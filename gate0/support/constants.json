@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "active": "83",
+    "cutoff": "842",
+    "max_y": "1024",
+    "pairs": "78",
+    "trials": "98304",
+    "wilson": "329891"
+  },
+  "script": "verify.py",
+  "script_sha256": "8de64c751cd644e94b6f864ed3862e1180f39d0d2c10567da95ddee2270c58c7"
+}
